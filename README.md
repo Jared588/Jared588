@@ -1,9 +1,6 @@
 ## Hi there, I'm Jared 👋
 I'm a Full Stack Developer.
 
-- 🔭 I’m currently working on [The Odin Project](https://www.theodinproject.com/)
-- 🌱 I’m currently learning about API's...
-
 [![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=Jared588&layout=compact)](https://github.com/Jared588)
 
 <!--
